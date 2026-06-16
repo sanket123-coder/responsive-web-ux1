@@ -1,0 +1,31 @@
+# Responsive Voice User Interface (VUI)
+
+## Intern Details
+Name: Sanket Dhanorkar
+Intern ID: CTIS2258
+Domain: UI/UX Design
+
+## Project Description
+This project is a responsive web-based Voice User Interface (VUI) that allows users to interact with a voice assistant using speech recognition and voice responses. The interface is designed to provide an accessible and user-friendly experience across desktop and mobile devices.
+
+## Features
+- Responsive Web Design
+- Speech Recognition
+- Voice Response
+- Microphone Interaction
+- Mobile Friendly Interface
+- User-Centered Design
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## User Flow
+User Opens Website → Clicks Microphone → Speaks Command → System Recognizes Speech → Assistant Responds
+
+## Live Demo
+Add your GitHub Pages URL here
+
+## Submitted By
+Sanket Dhanorkar
